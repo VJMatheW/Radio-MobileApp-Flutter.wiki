@@ -7,4 +7,3 @@ To practice and develop mobile app (Android and IOS) using **Flutter** SDK. Its 
 * Broadcast message, Update currently playing, last played, and next track - To practice sockets (using **SocketIO** not native web sockets)
 * Receive Notification - To practice notification for the app from **FCM**
 * Background Service - To play media in the background
-***
